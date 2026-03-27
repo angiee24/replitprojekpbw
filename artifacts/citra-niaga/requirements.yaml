@@ -1,0 +1,25 @@
+packages:
+  "framer-motion": "Animations for page transitions and interactive elements"
+  "recharts": "Charts for the admin statistics dashboard"
+  "date-fns": "Date formatting for history and reviews"
+  "react-hook-form": "Form state management"
+  "@hookform/resolvers": "Zod validation resolver for forms"
+  "zod": "Schema validation for forms"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes safely"
+
+images:
+  - path: "artifacts/citra-niaga/public/images/hero-banner.png"
+    description: "Vibrant illustration of a bustling traditional Indonesian commercial area with warm tropical lighting, terracotta tiled roofs, lush green plants, and a welcoming atmosphere, wide landscape shot"
+    aspect_ratio: "16:9"
+  - path: "artifacts/citra-niaga/public/images/pattern-overlay.png"
+    description: "Subtle traditional Indonesian Dayak or Batik inspired geometric seamless pattern in monochromatic warm cream color, useful for background textures"
+    aspect_ratio: "1:1"
+  - path: "artifacts/citra-niaga/public/images/kiosk-placeholder.png"
+    description: "A cozy modern traditional shop front in a tropical setting with wooden accents and warm lighting"
+    aspect_ratio: "4:3"
+
+notes:
+  - Using generated hooks from @workspace/api-client-react
+  - Auth state managed via a React Context that fetches /api/auth/me on mount
+  - Using Framer Motion for smooth page entries
