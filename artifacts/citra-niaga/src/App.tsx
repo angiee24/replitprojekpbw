@@ -11,6 +11,7 @@ import Gallery from "@/pages/public/Gallery";
 import Kiosks from "@/pages/public/Kiosks";
 import Reviews from "@/pages/public/Reviews";
 import Events from "@/pages/public/Events";
+import Detail from "@/pages/public/Detail";
 import Login from "@/pages/auth/Login";
 
 // Admin Pages
@@ -41,6 +42,7 @@ function Router() {
       <Route path="/kiosks" component={Kiosks} />
       <Route path="/reviews" component={Reviews} />
       <Route path="/events" component={Events} />
+      <Route path="/detail" component={Detail} />
       <Route path="/login" component={Login} />
 
       {/* Admin Routes (Protected by AdminLayout inside components) */}

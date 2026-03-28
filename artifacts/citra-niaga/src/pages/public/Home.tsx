@@ -70,8 +70,13 @@ export default function Home() {
             </motion.p>
             
             <motion.div variants={fadeIn} className="flex flex-wrap gap-4">
-              <Link href="/gallery">
+              <Link href="/detail">
                 <Button size="lg" className="rounded-full px-8 bg-primary hover:bg-primary/90 shadow-lg shadow-primary/30">
+                  Lihat Detail
+                </Button>
+              </Link>
+              <Link href="/gallery">
+                <Button size="lg" variant="outline" className="rounded-full px-8 bg-background/50 backdrop-blur-sm border-border hover:bg-background">
                   Explore Gallery
                 </Button>
               </Link>
